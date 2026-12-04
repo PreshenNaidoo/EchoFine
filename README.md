@@ -28,7 +28,7 @@ The work evaluates:
 - **TTE47 dataset (public release page)**:  
   https://www.thrive-centre.com/datasets/TTE47
 - **Released pretrained/fine-tuned models (EchoForge)**:  
-  https://github.com/thrive-centre/EchoForge/blob/main/echoforge/classification/models/EchoView47/README.md
+  [Models link](https://github.com/thrive-centre/EchoForge/blob/main/echoforge/classification/models/EchoFine/README.md)
 
 
 ---
